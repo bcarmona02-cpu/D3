@@ -12,7 +12,7 @@ public class Main {
         // Test 5
         System.out.println("324: " + transform(324));
         System.out.println("-200: " + transform(-200));
-        
+
     }
 
     // Unir los tres números transformados
