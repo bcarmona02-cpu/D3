@@ -7,7 +7,8 @@ public class Main {
         System.out.println(rgb(255,255,255));
         System.out.println(rgb(148,0,211));
         System.out.println(rgb(-20, 275, 125));
-
+        // Test 4
+        System.out.println("RGB: " + rgb(50 , 80, 25));
     }
 
     // Unir los tres números transformados
